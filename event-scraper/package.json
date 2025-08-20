@@ -1,0 +1,37 @@
+{
+  "name": "event-scraper",
+  "version": "1.0.0",
+  "description": "Universal event scraper for the 'मुंबई Event Techies' community",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "node src/test.js"
+  },
+  "keywords": [
+    "event",
+    "scraper",
+    "puppeteer",
+    "meetup",
+    "eventbrite",
+    "luma"
+  ],
+  "author": "मुंबई Event Techies",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "moment": "^2.29.4",
+    "puppeteer": "^24.16.2",
+    "user-agents": "^1.0.1444"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
